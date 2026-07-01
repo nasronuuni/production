@@ -1,0 +1,223 @@
+/* ==========================================================================
+   CONTACT PAGE EXCLUSIVE STYLES
+   ========================================================================== */
+
+/* 1. Contact Hero Customization */
+.contact-hero {
+    background: url('stu.jpg') no-repeat center center/cover;
+    position: relative;
+    padding: 0;
+    height: 40vh;
+}
+
+.contact-hero-overlay {
+    background: linear-gradient(to right, rgba(11, 26, 48, 0.95), rgba(11, 26, 48, 0.75));
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.contact-hero h1 {
+    font-size: 45px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    color: #cbd5e1;
+    max-width: 650px;
+}
+
+/* 2. Background and Structure */
+.bg-light {
+    background-color: #f8fafc;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 4fr 6fr; /* Bidix wuxuu qaadanayaa 40%, Midig 60% */
+    gap: 50px;
+    max-width: 1300px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+/* 3. Left Column: Sidebar Style */
+.contact-info-sidebar h2 {
+    font-size: 34px;
+    color: #0b1a30;
+    margin: 15px 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.sidebar-desc {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.info-blocks-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-card-item {
+    display: flex;
+    gap: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(11, 26, 48, 0.02);
+    border: 1px solid #e2e8f0;
+}
+
+.info-icon {
+    background: rgba(255, 204, 0, 0.15);
+    color: #0b1a30;
+    font-size: 22px;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    font-weight: bold;
+}
+
+.info-text h4 {
+    font-size: 16px;
+    color: #0b1a30;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.info-text p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* 4. Right Column: Premium Form Card */
+.contact-form-card {
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(11, 26, 48, 0.05);
+    border: 1px solid #f1f5f9;
+}
+
+.contact-form-card h3 {
+    font-size: 26px;
+    color: #0b1a30;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.contact-form-card p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Inputs and Layout inside Form */
+.premium-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0b1a30;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #334155;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+/* Focus Effects */
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ffcc00;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(255, 204, 0, 0.15);
+}
+
+/* Submit Button Style */
+.form-submit-btn {
+    background-color: #0b1a30;
+    color: #ffffff;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(11, 26, 48, 0.1);
+}
+
+.form-submit-btn:hover {
+    background-color: #ffcc00;
+    color: #0b1a30;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 204, 0, 0.25);
+}
+
+/* 5. Responsive Design */
+@media (max-width: 1024px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr; /* Waxay noqonayaan hal tiir oo is-saran */
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-form-card {
+        padding: 25px;
+    }
+    
+    .form-row-two {
+        grid-template-columns: 1fr; /* Inputs-ka hoos isku raddaya meeshii ay dhinac isku xigi lahaayeen */
+    }
+    
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+}

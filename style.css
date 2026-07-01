@@ -1,0 +1,312 @@
+/* Reset iyo Sharciyada Guud */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header iyo Logo leh Profile Image */
+.header {
+    background-color: #0b1a30; /* Deep Blue */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Masaafada u dhaxaysa sawirka iyo magaca */
+}
+
+.profile-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffcc00; 
+}
+
+.logo {
+    color: #ffcc00; /* Gold */
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover, 
+.navbar a.active {
+    color: #ffcc00;
+    border-bottom: 2px solid #ffcc00;
+}
+
+/* Hero Section (Waasac ah) */
+.hero-section {
+    background: linear-gradient(rgba(11, 26, 48, 0.75), rgba(11, 26, 48, 0.85)), url('s.jpg') no-repeat center center/cover;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 40px;
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 35px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #cbd5e1;
+}
+
+/* Badhamada */
+.btn {
+    background-color: #ffcc00;
+    color: #0b1a30;
+    padding: 14px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    display: inline-block;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #e6b800;
+    transform: translateY(-2px);
+}
+
+/* Waasacinta Layout-ka iyo Qaybaha (Sections) */
+.full-width-container {
+    width: 100%;
+}
+
+.section-padding {
+    padding: 100px 60px; /* Boos weyn oo kor iyo hoos ah */
+}
+
+.bg-white { background-color: #ffffff; }
+.bg-light { background-color: #f1f5f9; }
+
+.wide-content {
+    max-width: 1400px; /* Waa la waasiciyay si uu shaashada u guud maro */
+    margin: 0 auto;
+}
+
+.section-lead {
+    font-size: 22px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    color: #475569;
+}
+
+.tag {
+    color: #ffcc00;
+    background-color: #0b1a30;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Split Layout (About Teaser) */
+.split-layout {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.text-side {
+    flex: 1;
+}
+
+.text-side h3 {
+    font-size: 36px;
+    color: #0b1a30;
+    margin-bottom: 20px;
+}
+
+.text-side p {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.link-btn {
+    color: #0b1a30;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.link-btn:hover {
+    color: #ffcc00;
+}
+
+.image-side {
+    flex: 1;
+}
+
+.teaser-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Grid-ka Adeegyada Kooban */
+.services-teaser-grid {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.teaser-card {
+    background: #f8fafc;
+    padding: 40px;
+    border-radius: 10px;
+    flex: 1;
+    border-left: 5px solid #ffcc00;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.teaser-card h4 {
+    font-size: 22px;
+    color: #0b1a30;
+    margin-bottom: 15px;
+}
+
+/* Util Classes */
+.text-center { text-align: center; }
+.margin-bottom-sm { margin-bottom: 20px; }
+.margin-top-md { margin-top: 40px; }
+
+/* Footer-ka Fiican & Qaniga ah */
+.footer-rich {
+    background-color: #0b1a30;
+    color: #cbd5e1;
+    padding: 80px 60px 30px 60px;
+    margin-top: auto;
+}
+
+.footer-top {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.footer-brand {
+    flex: 2;
+}
+
+.footer-brand p {
+    margin-top: 15px;
+    max-width: 400px;
+}
+
+.footer-links, .footer-contact {
+    flex: 1;
+}
+
+.footer-rich h4 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #ffcc00;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+    .split-layout {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .services-teaser-grid, .footer-top {
+        flex-direction: column;
+    }
+    .section-padding {
+        padding: 60px 20px;
+    }
+    .header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+}
